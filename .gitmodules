@@ -1,0 +1,3 @@
+[submodule "mugfx"]
+	path = mugfx
+	url = git@github.com:Abhinavpatel00/mugfx.git

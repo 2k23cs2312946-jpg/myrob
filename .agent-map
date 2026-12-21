@@ -1,0 +1,10 @@
+# Desktop Starter | build:make | test:make test
+@ src/main.c:main
+@ shaders/main.slang,Makefile
+N app src/app.h App_state_API [AppState@7-12,app_init@14,app_step@15,app_toggle_pause@16]
+N appc src/app.c App_logic [app_init@4-9,app_step@11-16,app_toggle_pause@18-21]
+N main src/main.c Desktop_Vulkan_entry [AppPush@17-21,main@23-131]
+N test tests/test_app.c Host_tests [main@5-24]
+E main->app
+E appc->app
+E test->app
