@@ -59,7 +59,7 @@ typedef struct PuzzleSpec {
     uint8_t     par_edits;
     uint8_t     par_patches;
     uint8_t     max_patches; /* budget for program/comp/opt puzzles */
-    uint16_t    step_budget;
+    uint32_t    step_budget;
     uint8_t     coroutine_mode;
     uint8_t     theory_mode;
     uint8_t     difficulty;  /* 1..100 score */
