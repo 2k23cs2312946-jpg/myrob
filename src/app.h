@@ -230,7 +230,7 @@ typedef struct AppState {
     Particle    particles[PATCH_MAX_PARTICLES];
     AmbientMote motes[PATCH_MAX_MOTES];
     float       last_w, last_h;
-    char        toast[80];
+    char        toast[128];
     float       toast_t;
 } AppState;
 
